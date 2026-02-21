@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/peephole-optimizer/static/css/main.e6c13ad2.css",
+    "main.js": "/peephole-optimizer/static/js/main.48de912d.js",
+    "static/js/453.42a260f6.chunk.js": "/peephole-optimizer/static/js/453.42a260f6.chunk.js",
+    "index.html": "/peephole-optimizer/index.html",
+    "main.e6c13ad2.css.map": "/peephole-optimizer/static/css/main.e6c13ad2.css.map",
+    "main.48de912d.js.map": "/peephole-optimizer/static/js/main.48de912d.js.map",
+    "453.42a260f6.chunk.js.map": "/peephole-optimizer/static/js/453.42a260f6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.48de912d.js"
+  ]
+}
